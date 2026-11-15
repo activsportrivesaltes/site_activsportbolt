@@ -11,11 +11,17 @@ export type GalleryItem = {
 };
 
 export const gallery: GalleryItem[] = [
-
+{
+    id: '24',
+    src: '/images/Marche_Nordique11-2026.jpg',
+    alt: 'Marche Nordique',
+    caption: 'Marche Nordique',
+    category: 'Cours',
+  },
   {
     id: '23',
     src: '/images/Gym_Adaptee-112026.jpg',
-    alt: 'Gym_Adaptée',
+    alt: 'Gym Adaptée',
     caption: 'Gym_Adaptée',
     category: 'Cours',
   },
