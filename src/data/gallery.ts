@@ -11,7 +11,34 @@ export type GalleryItem = {
 };
 
 export const gallery: GalleryItem[] = [
-
+{
+    id: '28',
+    src: '/images/GymDouce2_12-2026 .jpg',
+    alt: 'Gym Douce',
+    caption: 'Gym Douce',
+    category: 'Cours',
+  },
+  {
+    id: '27',
+    src: '/images/GymDouce_12-2026.jpg',
+    alt: 'Gym Douce',
+    caption: 'Gym Douce',
+    category: 'Cours', 
+  }
+ {
+    id: '26',
+    src: '/images/MarcheNordique_12-2026.jpg',
+    alt: 'Marche Nordique',
+    caption: 'Marche Nordique',
+    category: 'Cours',
+  },
+  {
+    id: '25',
+    src: '/images/GymAdaptee-112026.jpg',
+    alt: 'Gym Adaptée',
+    caption: 'Gym_Adaptée',
+    category: 'Cours', 
+  }
 {
     id: '24',
     src: '/images/Marche_Nordique11-2026.jpg',
