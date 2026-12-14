@@ -20,14 +20,14 @@ export const gallery: GalleryItem[] = [
   },
   {
     id: '27',
-    src: '/images/GymDouce_12-2026.jpg',
+    src: '/images/GymDouce3_12-2026.jpg',
     alt: 'Gym Douce',
     caption: 'Gym Douce',
     category: 'Cours', 
   },
  {
     id: '26',
-    src: '/images/MarcheNordique_12-2026.jpg',
+    src: '/images/MarcheNordique_12-2026.jpeg',
     alt: 'Marche Nordique',
     caption: 'Marche Nordique',
     category: 'Cours',
