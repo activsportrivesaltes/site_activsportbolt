@@ -24,7 +24,7 @@ export const gallery: GalleryItem[] = [
     alt: 'Gym Douce',
     caption: 'Gym Douce',
     category: 'Cours', 
-  }
+  },
  {
     id: '26',
     src: '/images/MarcheNordique_12-2026.jpg',
@@ -38,7 +38,7 @@ export const gallery: GalleryItem[] = [
     alt: 'Gym Adaptée',
     caption: 'Gym_Adaptée',
     category: 'Cours', 
-  }
+  },
 {
     id: '24',
     src: '/images/Marche_Nordique11-2026.jpg',
